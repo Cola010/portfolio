@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <title>お知らせ | 株式会社エーテル</title>
+    <meta name="description" content="株式会社エーテルのお知らせ一覧ページです。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container flex-between">
+            <a href="index.html" class="logo"><div class="logo-icon">A</div><span class="logo-text">株式会社エーテル</span></a>
+            <nav class="nav-desktop">
+                <a href="news.html" class="active" style="color:var(--primary)">ニュース</a>
+                <a href="service.html">事業内容</a>
+                <a href="company.html">会社情報</a>
+                <a href="recruit.html">採用情報</a>
+                <a href="index.html#contact" class="btn btn-primary">お問い合わせ</a>
+            </nav>
+            <button id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+                <svg class="icon-menu" width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                <svg class="icon-close" width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <div id="mobile-menu">
+            <a href="news.html">ニュース</a>
+            <a href="service.html">事業内容</a>
+            <a href="company.html">会社情報</a>
+            <a href="recruit.html">採用情報</a>
+            <a href="index.html#contact" class="btn btn-primary full-width">お問い合わせ</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header fade-in">
+            <div class="container">
+                <h1 class="page-title">お知らせ</h1>
+                <div class="breadcrumb"><a href="index.html">TOP</a> > お知らせ</div>
+            </div>
+        </div>
+
+        <div class="container narrow">
+            <div class="news-filter fade-in">
+                <a href="#" class="news-tab active">すべて</a>
+                <a href="#" class="news-tab">お知らせ</a>
+                <a href="#" class="news-tab">プレスリリース</a>
+                <a href="#" class="news-tab">メディア掲載</a>
+            </div>
+
+            <div class="news-list-container fade-in">
+                <a href="news-detail.html" class="news-item" style="text-decoration:none;">
+                    <time datetime="2024-05-01">2024.05.01</time>
+                    <span class="tag info">お知らせ</span>
+                    <span class="text">コーポレートサイトをリニューアルオープンいたしました</span>
+                </a>
+                <div class="news-item">
+                    <time datetime="2024-04-20">2024.04.20</time>
+                    <span class="tag press">プレス</span>
+                    <span class="text">新規事業「Aether Cloud」のサービス提供開始について</span>
+                </div>
+                <div class="news-item">
+                    <time datetime="2024-04-15">2024.04.15</time>
+                    <span class="tag media">メディア</span>
+                    <span class="text">「TECH TIMES」にて弊社代表 山田のインタビューが掲載されました</span>
+                </div>
+                <div class="news-item">
+                    <time datetime="2024-04-10">2024.04.10</time>
+                    <span class="tag info">お知らせ</span>
+                    <span class="text">ゴールデンウィーク休業のお知らせ</span>
+                </div>
+                <div class="news-item">
+                    <time datetime="2024-03-25">2024.03.25</time>
+                    <span class="tag info">お知らせ</span>
+                    <span class="text">ISMS認証（ISO/IEC 27001）取得のお知らせ</span>
+                </div>
+                <div class="news-item">
+                    <time datetime="2024-03-01">2024.03.01</time>
+                    <span class="tag press">プレス</span>
+                    <span class="text">シリーズBラウンドにて総額5億円の資金調達を実施しました</span>
+                </div>
+            </div>
+
+            <div class="pagination fade-in">
+                <span class="page-num active">1</span>
+                <a href="#" class="page-num">2</a>
+                <a href="#" class="page-num">3</a>
+                <a href="#" class="page-num">></a>
+            </div>
+        </div>
+
+        <div class="section container text-center fade-in">
+            <h2 class="title mb-4">お問い合わせ</h2>
+            <p class="mb-6 text-sub">取材のご依頼やサービスについてのお問い合わせはこちら</p>
+            <a href="index.html#contact" class="btn btn-primary">お問い合わせフォームへ</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <div><h4>サービス</h4><a href="service.html">DXコンサルティング</a><a href="service.html">システム開発</a></div>
+                <div><h4>会社情報</h4><a href="company.html">会社概要</a><a href="company.html#access">アクセス</a><a href="privacy.html">プライバシーポリシー</a></div>
+                <div><h4>採用情報</h4><a href="recruit.html">新卒採用</a><a href="recruit.html">中途採用</a></div>
+            </div>
+            <div class="footer-bottom">
+                <div class="logo"><div class="logo-icon bg-white text-dark">A</div><span>株式会社エーテル</span></div>
+                <small>© 2024 Aether Inc.</small>
+            </div>
+        </div>
+    </footer>
+    <button id="top-btn" aria-label="ページトップへ戻る">↑</button>
+
+    <script src="js/main.js"></script>
+    <script>
+        // ページ固有JS (フィルタリング)
+        const tabs = document.querySelectorAll('.news-tab');
+        const items = document.querySelectorAll('.news-item');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', (e) => {
+                e.preventDefault();
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                const targetCategory = tab.textContent;
+                items.forEach(item => {
+                    const itemTag = item.querySelector('.tag').textContent;
+                    if (targetCategory === 'すべて' || 
+                       (targetCategory === 'プレスリリース' && itemTag === 'プレス') ||
+                       (targetCategory === 'メディア掲載' && itemTag === 'メディア') ||
+                       (targetCategory === 'お知らせ' && itemTag === 'お知らせ')) {
+                        item.style.display = 'grid'; 
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        const pages = document.querySelectorAll('.page-num');
+        pages.forEach(page => {
+            page.addEventListener('click', (e) => {
+                e.preventDefault();
+                pages.forEach(p => p.classList.remove('active'));
+                if(!page.textContent.includes('>')) { page.classList.add('active'); }
+                window.scrollTo({top: 0, behavior: 'smooth'});
+            });
+        });
+    </script>
+</body>
+</html>
